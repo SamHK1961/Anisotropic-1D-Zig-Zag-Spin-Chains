@@ -1,0 +1,19 @@
+# temporary files
+
+.ipynb_checkpoints/
+
+# Julia local cache
+.LocalPreferences/
+
+# temporary output/logs
+*.log
+*.tmp
+
+# Python caches
+__pycache__/
+*.pyc
+
+#OS clutter
+Thumbs.db
+.DS_Store
+desktop.ini
