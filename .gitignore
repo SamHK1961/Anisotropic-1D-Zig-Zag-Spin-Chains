@@ -19,3 +19,15 @@ docs/site/
 
 # Manifest.toml is omitted here (e.g is committed) to track the project's dependency versions
 
+ground_states/GS_N200_Delta1.5_seed5959401870895067722.jld2
+ground_states/GS_N200_Delta0.0_seed15042607601217516997.jld2
+ground_states/GS_N200_Delta0.5_seed11763000440376351536.jld2
+ground_states/GS_N200_Delta1.0_seed8284379329278674363.jld2
+ground_states/GS_N500_Delta0.0_seed15477301798058546342.jld2
+ground_states/GS_N500_Delta0.5_seed635083309025397985.jld2
+ground_states/GS_N500_Delta1.0_seed2100291927842670510.jld2
+ground_states/GS_N500_Delta1.5_seed16430634399489810605.jld2
+ground_states/GS_N150_Delta1.5_seed13809224348668048517.jld2
+ground_states/GS_N150_Delta0.0_seed9600880926838334613.jld2
+ground_states/GS_N150_Delta0.5_seed4803023967292661306.jld2
+ground_states/GS_N150_Delta1.0_seed2765793690005101117.jld2
