@@ -1,0 +1,4 @@
+file,N,Delta,seed,status,energy_check_error,completed_steps,elapsed_s,message
+GS_N20_Delta0.0_seed17609283080553881185.jld2,20,0.0,17609283080553881185,FILTERED,,0,0.0,Excluded by configured parameter filters
+GS_N20_Delta0.5_seed10991771857039024037.jld2,20,0.5,10991771857039024037,FILTERED,,0,0.0,Excluded by configured parameter filters
+GS_N20_Delta1.0_seed2053117753728330224.jld2,20,1.0,2053117753728330224,COMPLETED,5.329070518200751e-15,100,4910.119426012039,""
