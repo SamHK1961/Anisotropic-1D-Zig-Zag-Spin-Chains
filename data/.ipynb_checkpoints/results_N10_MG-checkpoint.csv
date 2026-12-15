@@ -1,0 +1,2 @@
+run_id,seed,N,nsweeps,maxdim,cutoff,energy_tol,final_energy,energy_per_site,signed_error,abs_error,converged,first_converged_sweep,actual_sweeps,maxlinkdim,maxerr,dmrg_time_s
+1,3317906725914223805,10,30,500,1.0e-14,1.0e-12,-3.7499999999999876,-0.3749999999999988,1.2212453270876722e-15,1.2212453270876722e-15,true,3,3,32,9.186817660541422e-15,18.1447083
